@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- ART-PROMPT-v2 §12 maskable: full-bleed background, NO rounded
+       corners; motif in translate(51.2 51.2) scale(0.8) group so its
+       bbox lands at x 147.2..364.8 / y 136..376 (central 80%). -->
+  <defs>
+    <linearGradient id="fieldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0D1B2E"/>
+      <stop offset="1" stop-color="#1B3A5F"/>
+    </linearGradient>
+    <radialGradient id="sunGrad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F2CE84"/>
+      <stop offset="1" stop-color="#E9B44C"/>
+    </radialGradient>
+    <linearGradient id="pillarGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9D4E3"/>
+      <stop offset="1" stop-color="#93A7C0"/>
+    </linearGradient>
+    <linearGradient id="archGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9D4E3"/>
+      <stop offset="1" stop-color="#93A7C0"/>
+    </linearGradient>
+    <linearGradient id="capGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9B44C"/>
+      <stop offset="1" stop-color="#B98A2F"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#fieldGrad)"/>
+  <g transform="translate(51.2 51.2) scale(0.8)">
+    <circle cx="256" cy="226" r="60" fill="url(#sunGrad)"/>
+    <rect x="150" y="184" width="34" height="210" fill="url(#pillarGrad)"/>
+    <rect x="328" y="184" width="34" height="210" fill="url(#pillarGrad)"/>
+    <path d="M150 244 A106 138 0 0 1 362 244 L328 244 A72 108 0 0 0 184 244 Z" fill="url(#archGrad)"/>
+    <rect x="145" y="164" width="44" height="20" fill="url(#capGrad)"/>
+    <rect x="323" y="164" width="44" height="20" fill="url(#capGrad)"/>
+    <rect x="120" y="394" width="272" height="12" fill="#93A7C0"/>
+  </g>
+</svg>

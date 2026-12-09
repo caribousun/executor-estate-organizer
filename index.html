@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1b2e">
+<title>Executor's Estate Organizer</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-text">
+    <p class="kicker">Tuckory · Estate Settlement</p>
+    <h1>The Executor&rsquo;s<br>Estate Organizer</h1>
+    <p class="hero-sub">Four calm phases, every record in one place — on this device only.</p>
+  </div>
+  <div class="hero-band">
+    <!-- ART-PROMPT-v2: background layer, desktop (field + grain) -->
+    <svg class="art-layer art-bg art-d" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="fieldGrad-dd" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0D1B2E"/>
+          <stop offset="1" stop-color="#1B3A5F"/>
+        </linearGradient>
+        <filter id="grainFilter-dd" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" stitchTiles="stitch" result="n"/>
+          <feColorMatrix in="n" type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.04 0"/>
+        </filter>
+      </defs>
+      <rect width="1200" height="260" fill="url(#fieldGrad-dd)"/>
+      <rect width="1200" height="260" fill="#FFFFFF" filter="url(#grainFilter-dd)"/>
+    </svg>
+    <!-- ART-PROMPT-v2: focal layer, desktop -->
+    <svg class="art-layer art-focal art-d" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+      <defs>
+        <radialGradient id="sunGrad-dd" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stop-color="#F2CE84"/>
+          <stop offset="1" stop-color="#E9B44C"/>
+        </radialGradient>
+        <linearGradient id="pillarGrad-dd" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#C9D4E3"/>
+          <stop offset="1" stop-color="#93A7C0"/>
+        </linearGradient>
+        <linearGradient id="archGrad-dd" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#C9D4E3"/>
+          <stop offset="1" stop-color="#93A7C0"/>
+        </linearGradient>
+        <linearGradient id="capGrad-dd" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#E9B44C"/>
+          <stop offset="1" stop-color="#B98A2F"/>
+        </linearGradient>
+        <linearGradient id="pathGrad-dd" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#C9D4E3"/>
+          <stop offset="1" stop-color="#93A7C0"/>
+        </linearGradient>
+        <linearGradient id="docGrad-dd" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#FFFFFF"/>
+          <stop offset="1" stop-color="#F4F7FB"/>
+        </linearGradient>
+        <filter id="shadowBlur-dd" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="5"/>
+        </filter>
+      </defs>
+      <g class="sun-anim">
+        <circle class="el-sun" cx="600" cy="92" r="34" fill="url(#sunGrad-dd)"/>
+      </g>
+      <g opacity="0.18" filter="url(#shadowBlur-dd)" transform="translate(0 6)">
+        <path d="M472 120 A128 76 0 0 1 728 120 L698 120 A98 46 0 0 0 502 120 Z" fill="#081120"/>
+        <rect x="472" y="86" width="46" height="150" fill="#081120"/>
+        <rect x="682" y="86" width="46" height="150" fill="#081120"/>
+        <rect x="466" y="70" width="58" height="16" fill="#081120"/>
+        <rect x="676" y="70" width="58" height="16" fill="#081120"/>
+      </g>
+      <g class="el-gate">
+        <rect class="el-pillar-l" x="472" y="86" width="46" height="150" fill="url(#pillarGrad-dd)"/>
+        <rect class="el-pillar-r" x="682" y="86" width="46" height="150" fill="url(#pillarGrad-dd)"/>
+        <path class="el-arch" d="M472 120 A128 76 0 0 1 728 120 L698 120 A98 46 0 0 0 502 120 Z" fill="url(#archGrad-dd)"/>
+        <path class="el-arch-line" d="M502 120 A98 46 0 0 1 698 120" fill="none" stroke="#081120" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        <rect class="el-cap-l" x="466" y="70" width="58" height="16" fill="url(#capGrad-dd)"/>
+        <rect class="el-cap-r" x="676" y="70" width="58" height="16" fill="url(#capGrad-dd)"/>
+      </g>
+      <polygon class="el-path" points="540,236 660,236 622,190 578,190" fill="url(#pathGrad-dd)"/>
+      <g opacity="0.18" filter="url(#shadowBlur-dd)" transform="translate(0 6)">
+        <g transform="rotate(-3 880 168)">
+          <rect x="805" y="114" width="150" height="108" fill="#081120"/>
+        </g>
+      </g>
+      <g class="el-doc" transform="rotate(-3 880 168)">
+        <rect class="el-sheet" x="805" y="114" width="150" height="108" fill="url(#docGrad-dd)" stroke="#081120" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        <circle class="el-seal" cx="918" cy="140" r="13" fill="#B98A2F" stroke="#081120" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        <rect x="821" y="156" width="96" height="7" fill="#5B6B82"/>
+        <rect x="821" y="172" width="88" height="7" fill="#5B6B82"/>
+        <rect x="821" y="188" width="96" height="7" fill="#5B6B82"/>
+        <rect x="821" y="204" width="64" height="7" fill="#5B6B82"/>
+      </g>
+    </svg>
+    <!-- ART-PROMPT-v2: background layer, phone (field + grain) -->
+    <svg class="art-layer art-bg art-p" viewBox="0 0 480 220" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="fieldGrad-pp" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0D1B2E"/>
+          <stop offset="1" stop-color="#1B3A5F"/>
+        </linearGradient>
+        <filter id="grainFilter-pp" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" stitchTiles="stitch" result="n"/>
+          <feColorMatrix in="n" type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.04 0"/>
+        </filter>
+      </defs>
+      <rect width="480" height="220" fill="url(#fieldGrad-pp)"/>
+      <rect width="480" height="220" fill="#FFFFFF" filter="url(#grainFilter-pp)"/>
+    </svg>
+    <!-- ART-PROMPT-v2: focal layer, phone -->
+    <svg class="art-layer art-focal art-p" viewBox="0 0 480 220" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+      <defs>
+        <radialGradient id="sunGrad-pp" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stop-color="#F2CE84"/>
+          <stop offset="1" stop-color="#E9B44C"/>
+        </radialGradient>
+        <linearGradient id="pillarGrad-pp" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#C9D4E3"/>
+          <stop offset="1" stop-color="#93A7C0"/>
+        </linearGradient>
+        <linearGradient id="archGrad-pp" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#C9D4E3"/>
+          <stop offset="1" stop-color="#93A7C0"/>
+        </linearGradient>
+        <linearGradient id="capGrad-pp" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#E9B44C"/>
+          <stop offset="1" stop-color="#B98A2F"/>
+        </linearGradient>
+        <linearGradient id="pathGrad-pp" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#C9D4E3"/>
+          <stop offset="1" stop-color="#93A7C0"/>
+        </linearGradient>
+        <linearGradient id="docGrad-pp" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#FFFFFF"/>
+          <stop offset="1" stop-color="#F4F7FB"/>
+        </linearGradient>
+        <filter id="shadowBlur-pp" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="5"/>
+        </filter>
+      </defs>
+      <g class="sun-anim">
+        <circle class="el-sun" cx="240" cy="78" r="28" fill="url(#sunGrad-pp)"/>
+      </g>
+      <g opacity="0.18" filter="url(#shadowBlur-pp)" transform="translate(0 6)">
+        <path d="M176 104 A64 66 0 0 1 304 104 L284 104 A44 46 0 0 0 196 104 Z" fill="#081120"/>
+        <rect x="176" y="78" width="30" height="122" fill="#081120"/>
+        <rect x="274" y="78" width="30" height="122" fill="#081120"/>
+        <rect x="172" y="66" width="38" height="12" fill="#081120"/>
+        <rect x="270" y="66" width="38" height="12" fill="#081120"/>
+      </g>
+      <g class="el-gate">
+        <rect class="el-pillar-l" x="176" y="78" width="30" height="122" fill="url(#pillarGrad-pp)"/>
+        <rect class="el-pillar-r" x="274" y="78" width="30" height="122" fill="url(#pillarGrad-pp)"/>
+        <path class="el-arch" d="M176 104 A64 66 0 0 1 304 104 L284 104 A44 46 0 0 0 196 104 Z" fill="url(#archGrad-pp)"/>
+        <path class="el-arch-line" d="M196 104 A44 46 0 0 1 284 104" fill="none" stroke="#081120" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        <rect class="el-cap-l" x="172" y="66" width="38" height="12" fill="url(#capGrad-pp)"/>
+        <rect class="el-cap-r" x="270" y="66" width="38" height="12" fill="url(#capGrad-pp)"/>
+      </g>
+      <polygon class="el-path" points="214,200 266,200 250,164 230,164" fill="url(#pathGrad-pp)"/>
+      <g opacity="0.18" filter="url(#shadowBlur-pp)" transform="translate(0 6)">
+        <g transform="rotate(-3 368 148)">
+          <rect x="320" y="113" width="96" height="70" fill="#081120"/>
+        </g>
+      </g>
+      <g class="el-doc" transform="rotate(-3 368 148)">
+        <rect class="el-sheet" x="320" y="113" width="96" height="70" fill="url(#docGrad-pp)" stroke="#081120" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        <circle class="el-seal" cx="392" cy="128" r="9" fill="#B98A2F" stroke="#081120" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        <rect x="330" y="140" width="60" height="5" fill="#5B6B82"/>
+        <rect x="330" y="151" width="54" height="5" fill="#5B6B82"/>
+        <rect x="330" y="162" width="60" height="5" fill="#5B6B82"/>
+        <rect x="330" y="173" width="38" height="5" fill="#5B6B82"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<div id="sampleBanner" class="sample-banner" hidden>
+  <span><strong>Sample estate loaded.</strong> The Bennett estate below is fictional — it shows what &ldquo;done&rdquo; looks like. Your own entries stay on this device.</span>
+  <button id="startOwnBtn" class="btn btn-gold btn-small" type="button">Start my own estate</button>
+</div>
+
+<div id="backupBanner" class="backup-banner" hidden>
+  <span id="backupBannerText">Last backup: never. Export one now.</span>
+  <span class="banner-actions">
+    <button id="backupNowBtn" class="btn btn-gold btn-small" type="button">Export one now</button>
+    <button id="backupDismissBtn" class="btn btn-tiny btn-ghost" type="button" aria-label="Dismiss backup reminder">✕</button>
+  </span>
+</div>
+
+<nav class="tabs" id="tabs" aria-label="Sections">
+  <button type="button" data-view="overview" class="tab active">Overview</button>
+  <button type="button" data-view="journey" class="tab">Journey</button>
+  <button type="button" data-view="people" class="tab">People &amp; Papers</button>
+  <button type="button" data-view="calls" class="tab">Calls &amp; Certificates</button>
+  <button type="button" data-view="money" class="tab">Money</button>
+  <button type="button" data-view="accounting" class="tab">Final Accounting</button>
+  <button type="button" data-view="wishes" class="tab">Wishes</button>
+  <button type="button" data-view="activity" class="tab">Activity</button>
+  <button type="button" data-view="data" class="tab">Data</button>
+</nav>
+
+<main>
+  <!-- OVERVIEW -->
+  <section class="view active" id="view-overview">
+    <div class="grid grid-2">
+      <div class="card">
+        <h2>The estate</h2>
+        <form id="estateForm" class="form">
+          <label><span id="decedentLabel">Decedent&rsquo;s name</span> <input name="decedent" type="text" autocomplete="off"></label>
+          <label id="dodField">Date of death <input name="dateOfDeath" type="date"></label>
+          <label>Executor <input name="executor" type="text" autocomplete="off"></label>
+          <label>Your name (record keeper) <input name="recordKeeper" type="text" autocomplete="off" placeholder="Stamped on every activity entry"></label>
+          <label>I&rsquo;m using this app to
+            <select name="mode">
+              <option value="settling">I&rsquo;m settling an estate</option>
+              <option value="planning">I&rsquo;m planning my own affairs</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>County <input name="county" type="text" autocomplete="off"></label>
+            <label>State <input name="state" type="text" maxlength="2" autocomplete="off"></label>
+          </div>
+          <label>Probate case number <input name="caseNumber" type="text" autocomplete="off"></label>
+          <button class="btn btn-primary" type="submit">Save estate details</button>
+        </form>
+      </div>
+      <div class="card">
+        <h2>Journey progress</h2>
+        <div class="ring-wrap">
+          <div class="ring" id="progressRing" role="img" aria-label="Overall progress">
+            <span class="ring-num" id="progressNum">0%</span>
+          </div>
+          <div class="ring-side">
+            <p class="muted">Across all four phases. Work the Journey tab in order — each phase builds on the last.</p>
+            <div id="phaseDots" class="phase-dots"></div>
+          </div>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><span class="stat-label">Assets recorded</span><span class="stat-value" id="statAssets">$0.00</span></div>
+          <div class="stat"><span class="stat-label">Paid out</span><span class="stat-value" id="statOut">$0.00</span></div>
+          <div class="stat"><span class="stat-label">Remaining</span><span class="stat-value" id="statRemaining">$0.00</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="card note-card">
+      <h3>An honest note</h3>
+      <p>This is an organizing and record-keeping tool, not legal, tax, or financial advice. Probate rules, claim deadlines, and tax duties vary by state and by estate. For advice about a specific estate, an estate attorney or CPA is the right call — and bringing this organizer, filled in, makes that help faster and cheaper.</p>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="view" id="view-journey">
+    <div id="phaseList"></div>
+  </section>
+
+  <!-- PEOPLE & PAPERS -->
+  <section class="view" id="view-people">
+    <div class="card">
+      <h2>Key contacts</h2>
+      <div id="contactList" class="record-list"></div>
+      <form id="contactForm" class="form form-add">
+        <div class="form-row">
+          <label>Role <input name="role" type="text" placeholder="Attorney, bank, funeral home…" required></label>
+          <label>Name <input name="name" type="text"></label>
+        </div>
+        <div class="form-row">
+          <label>Organization <input name="org" type="text"></label>
+          <label>Phone <input name="phone" type="tel"></label>
+        </div>
+        <label>Email <input name="email" type="email"></label>
+        <label>Notes <input name="notes" type="text"></label>
+        <button class="btn btn-primary" type="submit">Add contact</button>
+      </form>
+    </div>
+    <div class="card">
+      <h2>Document locations</h2>
+      <p class="muted">Where the papers live — so any call can start with the document in hand.</p>
+      <div id="documentList" class="record-list"></div>
+      <form id="documentForm" class="form form-add">
+        <div class="form-row">
+          <label>Document <input name="name" type="text" placeholder="Will, deed, policy…" required></label>
+          <label>Location <input name="location" type="text" placeholder="Home safe, folder 2…" required></label>
+        </div>
+        <label>Notes <input name="notes" type="text"></label>
+        <button class="btn btn-primary" type="submit">Add document</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CALLS & CERTIFICATES -->
+  <section class="view" id="view-calls">
+    <div class="card">
+      <h2>Institution call log</h2>
+      <p class="muted">Representative names and confirmation numbers — the details that make the second call short.</p>
+      <div id="callList" class="record-list"></div>
+      <form id="callForm" class="form form-add">
+        <div class="form-row">
+          <label>Date <input name="date" type="date" required></label>
+          <label>Institution <input name="institution" type="text" required></label>
+        </div>
+        <div class="form-row">
+          <label>Spoke with <input name="person" type="text"></label>
+          <label>Phone <input name="phone" type="tel"></label>
+        </div>
+        <label>Reason <input name="reason" type="text"></label>
+        <label>Outcome <input name="outcome" type="text"></label>
+        <div class="form-row">
+          <label>Confirmation no. <input name="confirmation" type="text"></label>
+          <label>Follow-up date <input name="followUp" type="date"></label>
+        </div>
+        <button class="btn btn-primary" type="submit">Log call</button>
+      </form>
+    </div>
+    <div class="card">
+      <h2>Death certificate tracker</h2>
+      <div class="cert-summary">
+        <div class="stat"><span class="stat-label">Ordered</span><span class="stat-value" id="certOrdered">0</span></div>
+        <div class="stat"><span class="stat-label">Sent</span><span class="stat-value" id="certSent">0</span></div>
+        <div class="stat"><span class="stat-label">On hand</span><span class="stat-value" id="certOnHand">0</span></div>
+      </div>
+      <form id="certOrderedForm" class="form form-inline">
+        <label>Certified copies ordered <input name="ordered" type="number" min="0" step="1"></label>
+        <button class="btn btn-primary" type="submit">Update</button>
+      </form>
+      <div id="certSentList" class="record-list"></div>
+      <form id="certSentForm" class="form form-add">
+        <div class="form-row">
+          <label>Sent to <input name="recipient" type="text" required></label>
+          <label>Copies <input name="count" type="number" min="1" step="1" value="1" required></label>
+          <label>Date <input name="date" type="date"></label>
+        </div>
+        <button class="btn btn-primary" type="submit">Record copies sent</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- MONEY -->
+  <section class="view" id="view-money">
+    <div class="card">
+      <h2>Asset &amp; account inventory</h2>
+      <div id="assetList" class="record-list"></div>
+      <p class="total-line">Total assets <strong id="assetTotal">$0.00</strong></p>
+      <form id="assetForm" class="form form-add">
+        <div class="form-row">
+          <label>Asset <input name="name" type="text" required></label>
+          <label>Type <input name="type" type="text" placeholder="Bank, property, vehicle…"></label>
+        </div>
+        <div class="form-row">
+          <label>Value <input name="value" type="text" inputmode="decimal" placeholder="0.00" required></label>
+          <label>Status <input name="status" type="text" placeholder="Held, sold, collected…"></label>
+        </div>
+        <label>Notes <input name="notes" type="text"></label>
+        <button class="btn btn-primary" type="submit">Add asset</button>
+      </form>
+      <div class="csv-import">
+        <p class="muted">Already tracking assets in a spreadsheet? Save it as a CSV file (name and amount columns) and import it instead of re-typing.</p>
+        <label class="btn btn-ghost file-btn">Import CSV
+          <input id="assetCsvFile" type="file" accept=".csv,text/csv,text/plain" hidden>
+        </label>
+        <p id="assetCsvMsg" class="data-msg" role="status"></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Estate expense ledger</h2>
+      <div id="expenseList" class="record-list"></div>
+      <div id="expenseCats" class="cat-totals"></div>
+      <p class="total-line">Total expenses <strong id="expenseTotal">$0.00</strong></p>
+      <form id="expenseForm" class="form form-add">
+        <div class="form-row">
+          <label>Date <input name="date" type="date"></label>
+          <label>Payee <input name="payee" type="text" required></label>
+        </div>
+        <div class="form-row">
+          <label>Category <select name="category" id="expenseCategory"></select></label>
+          <label>Amount <input name="amount" type="text" inputmode="decimal" placeholder="0.00" required></label>
+        </div>
+        <label>Notes <input name="notes" type="text"></label>
+        <button class="btn btn-primary" type="submit">Add expense</button>
+      </form>
+      <div class="csv-import">
+        <p class="muted">Already tracking expenses in a spreadsheet? Save it as a CSV file (description and amount columns) and import it instead of re-typing. Imported rows land in the &ldquo;Other&rdquo; category, marked as imported from CSV.</p>
+        <label class="btn btn-ghost file-btn">Import CSV
+          <input id="expenseCsvFile" type="file" accept=".csv,text/csv,text/plain" hidden>
+        </label>
+        <p id="expenseCsvMsg" class="data-msg" role="status"></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Creditor &amp; claim log</h2>
+      <p class="muted">Verify every claim before paying — a claim is an allegation, not a bill.</p>
+      <div id="claimList" class="record-list"></div>
+      <p class="total-line">Claimed <strong id="claimClaimed">$0.00</strong> · Paid <strong id="claimPaid">$0.00</strong></p>
+      <form id="claimForm" class="form form-add">
+        <div class="form-row">
+          <label>Creditor <input name="creditor" type="text" required></label>
+          <label>Status <input name="status" type="text" placeholder="Pending, verified, paid, not owed…"></label>
+        </div>
+        <div class="form-row">
+          <label>Amount claimed <input name="claimed" type="text" inputmode="decimal" placeholder="0.00" required></label>
+          <label>Amount paid <input name="paid" type="text" inputmode="decimal" placeholder="0.00"></label>
+          <label>Claim deadline <input name="dueDate" type="date"></label>
+        </div>
+        <label>Notes <input name="notes" type="text"></label>
+        <button class="btn btn-primary" type="submit">Add claim</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>Distribution record</h2>
+      <div id="distributionList" class="record-list"></div>
+      <p class="total-line">Total distributed <strong id="distributionTotal">$0.00</strong></p>
+      <form id="distributionForm" class="form form-add">
+        <div class="form-row">
+          <label>Beneficiary <input name="beneficiary" type="text" required></label>
+          <label>Date <input name="date" type="date"></label>
+        </div>
+        <div class="form-row">
+          <label>Amount <input name="amount" type="text" inputmode="decimal" placeholder="0.00" required></label>
+          <label>Method <input name="method" type="text" placeholder="Estate check, transfer…"></label>
+        </div>
+        <label>Notes <input name="notes" type="text"></label>
+        <button class="btn btn-primary" type="submit">Record distribution</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ACCOUNTING -->
+  <section class="view" id="view-accounting">
+    <div class="card accounting-card">
+      <h2>Final accounting</h2>
+      <p class="muted">Built live from the inventory, ledger, claim log, and distribution record — the same math as the printed organizer.</p>
+      <table class="acct-table">
+        <tbody>
+          <tr><td>Assets collected</td><td class="num" id="acctAssets">$0.00</td></tr>
+          <tr><td>Less: estate expenses</td><td class="num" id="acctExpenses">$0.00</td></tr>
+          <tr><td>Less: claims paid</td><td class="num" id="acctClaims">$0.00</td></tr>
+          <tr class="subtotal"><td>Total paid out</td><td class="num" id="acctOut">$0.00</td></tr>
+          <tr class="subtotal"><td>Available for distribution</td><td class="num" id="acctAvailable">$0.00</td></tr>
+          <tr><td>Distributed to beneficiaries</td><td class="num" id="acctDistributed">$0.00</td></tr>
+          <tr class="grand"><td>Remaining</td><td class="num" id="acctRemaining">$0.00</td></tr>
+        </tbody>
+      </table>
+      <p id="acctVerdict" class="acct-verdict"></p>
+      <div id="beneficiaryBlock"></div>
+      <button class="btn btn-primary" id="printBtn" type="button">Print / save the full record as PDF</button>
+    </div>
+  </section>
+
+  <!-- WISHES -->
+  <section class="view" id="view-wishes">
+    <div class="card">
+      <h2>Wishes &amp; instructions</h2>
+      <p class="muted">Planning ahead? Record your wishes here so your executor can follow them. If you are the executor, this is also where the decedent&rsquo;s known wishes belong.</p>
+      <form id="wishesForm" class="form">
+        <label>Funeral &amp; burial wishes <textarea name="funeralBurial" rows="3" placeholder="Service wishes, burial or cremation, cemetery or plot…"></textarea></label>
+        <label>Service preferences <textarea name="servicePreferences" rows="3" placeholder="Music, readings, flowers, viewing, who should be invited…"></textarea></label>
+        <label>Personal instructions &amp; letters <textarea name="personalInstructions" rows="3" placeholder="Letters written and where they are, items promised to specific people, anything your executor should know…"></textarea></label>
+        <label>Where things are <textarea name="pointers" rows="3" placeholder="Safe and its combination holder, key documents, accounts, passwords held by…"></textarea></label>
+        <button class="btn btn-primary" type="submit">Save wishes &amp; instructions</button>
+        <p id="wishesMsg" class="data-msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ACTIVITY -->
+  <section class="view" id="view-activity">
+    <div class="card">
+      <h2>Activity log</h2>
+      <p class="muted">Every record added, edited, or deleted in this app is written here automatically, with the date, time, and the record keeper&rsquo;s name. Entries cannot be edited or deleted — only <strong>Erase all data</strong> clears this log, and that now takes an export or an explicit acknowledgement plus a typed confirmation first. Export the share packet on the Data page to share this log with co-executors, beneficiaries, or your attorney.</p>
+      <div id="activityList" class="activity-list"></div>
+    </div>
+  </section>
+
+  <!-- DATA -->
+  <section class="view" id="view-data">
+    <div class="card">
+      <h2>Backup &amp; restore</h2>
+      <p class="muted">Everything lives in this browser&rsquo;s storage on this device. Export a backup file regularly — it is the only copy. Backups are stamped for this app only; files from other apps are refused.</p>
+      <p class="muted">One private record on your device — share the printed Final Accounting + Activity Log with co-executors, beneficiaries, or your attorney.</p>
+      <p class="muted" id="lastBackup">Last backup: never</p>
+      <div class="btn-row">
+        <button class="btn btn-primary" id="exportBtn" type="button">Export backup (.json)</button>
+        <label class="btn btn-ghost file-btn">Import backup
+          <input id="importFile" type="file" accept=".json,application/json" hidden>
+        </label>
+      </div>
+      <p id="dataMsg" class="data-msg" role="status"></p>
+    </div>
+    <div class="card">
+      <h2>Share a read-only copy</h2>
+      <p class="muted">Export a single read-only HTML file with the estate summary, final accounting, wishes, key lists, and the activity log — for a co-executor, beneficiary, or attorney. It cannot be edited back into the app. In planning mode this becomes your <strong>handover packet</strong> for your executor.</p>
+      <button class="btn btn-primary" id="sharePacketBtn" type="button">Export share packet (.html)</button>
+    </div>
+    <div class="card">
+      <h2>Install this app</h2>
+      <p class="muted">In your browser menu choose <strong>Add to Home Screen</strong> (or <strong>Install app</strong>). After the first load it works fully offline — no account, no tracking, no data ever leaves this device.</p>
+    </div>
+    <div class="card danger-card">
+      <h2>Start over</h2>
+      <p class="muted">Erase every record in this app and return to a blank organizer. This takes three steps, and the first one is a backup — your activity log is part of what would be destroyed.</p>
+      <button class="btn btn-danger" id="resetBtn" type="button">Erase all data</button>
+      <div id="eraseFlow" hidden>
+        <div id="eraseStep1">
+          <h3>Step 1 of 3 — What will be destroyed</h3>
+          <p>Erasing permanently destroys <strong>everything</strong> in this app, including:</p>
+          <ul id="eraseList" class="erase-list"></ul>
+          <p><strong>Your activity log will be destroyed too.</strong> Once erased, no one — including you — can prove what was recorded. Export your records first, or check the acknowledgement below.</p>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="eraseExportBtn" type="button">Export my records first</button>
+          </div>
+          <label class="ack-label"><input type="checkbox" id="eraseAck"> I understand my activity log and all records will be permanently destroyed</label>
+          <div class="btn-row">
+            <button class="btn btn-danger" id="eraseContinueBtn" type="button" disabled>Continue</button>
+            <button class="btn btn-ghost" id="eraseCancelBtn" type="button">Cancel</button>
+          </div>
+        </div>
+        <div id="eraseStep2" hidden>
+          <h3>Step 2 of 3 — Final confirmation</h3>
+          <p>Type the word <strong>ERASE</strong> to confirm. There is no undo.</p>
+          <div class="form">
+            <label>Type ERASE <input id="eraseType" type="text" autocomplete="off" placeholder="ERASE"></label>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-danger" id="eraseFinalBtn" type="button" disabled>Permanently erase everything</button>
+            <button class="btn btn-ghost" id="eraseBackBtn" type="button">Back</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Print-only full record -->
+<div id="printSheet" aria-hidden="true"></div>
+
+<footer class="foot">
+  <p>Executor&rsquo;s Estate Organizer · Tuckory · An organizing tool — not legal, tax, or financial advice. · <a href="./privacy.html">Privacy</a></p>
+</footer>
+
+<script src="./estate.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
