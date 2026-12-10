@@ -7,7 +7,7 @@
    ever consults this app's own cache, never the origin-wide cache
    storage. */
 const CACHE_PREFIX = 'executor-estate-organizer-';
-const CACHE = 'executor-estate-organizer-v5';
+const CACHE = 'executor-estate-organizer-v6';
 const SHELL = [
   './',
   './index.html',

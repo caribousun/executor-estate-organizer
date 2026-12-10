@@ -567,19 +567,24 @@ function buildPrintSheet() {
     ['Personal instructions & letters', record.wishes.personalInstructions],
     ['Where things are', record.wishes.pointers]
   ].filter(function (r) { return r[1]; });
-  html.push('<h2 class="p-h">Wishes &amp; instructions</h2>' + (wishRows.length ? wishRows.map(function (r) {
+  html.push('<div class="p-keep"><h2 class="p-h">Wishes &amp; instructions</h2>' + (wishRows.length ? wishRows.map(function (r) {
     return '<p class="p-line"><strong>' + esc(r[0]) + ':</strong> ' + esc(r[1]) + '</p>';
-  }).join('') : '<p class="p-empty">None recorded.</p>'));
+  }).join('') : '<p class="p-empty">None recorded.</p>') + '</div>');
   html.push('<h2 class="p-h">Activity log</h2>' + (record.activity.length ? record.activity.map(function (x) {
     const when = x.at ? new Date(x.at).toLocaleString() : '';
     return '<p class="p-line">' + esc(when) + ' — ' + esc(x.section) + ' · ' + esc(x.action) +
       (x.description ? ' — ' + esc(x.description) : '') + (x.by ? ' (by ' + esc(x.by) + ')' : '') + '</p>';
   }).join('') : '<p class="p-empty">No activity recorded.</p>'));
-  html.push('<h2 class="p-h">Journey checklist</h2>' + Estate.PHASES.map(function (p) {
+  /* Closing block: the checklist and the disclaimer are wrapped in
+     .p-closing, whose print rule (break-inside: avoid) keeps them
+     together — they move to the next page as one complete block
+     rather than stranding a last row + disclaimer on a near-empty
+     page (Albert print review, 2026-12-10). */
+  html.push('<div class="p-closing"><h2 class="p-h">Journey checklist</h2>' + Estate.PHASES.map(function (p) {
     const pr = Estate.phaseProgress(record, p.id);
     return '<p class="p-line">Phase ' + p.n + ' · ' + esc(p.name) + ' — ' + pr.done + ' of ' + pr.total + ' complete</p>';
-  }).join(''));
-  html.push('<p class="p-meta">An organizing and record-keeping tool — not legal, tax, or financial advice.</p>');
+  }).join('') +
+  '<p class="p-meta">An organizing and record-keeping tool — not legal, tax, or financial advice.</p></div>');
   $('#printSheet').innerHTML = html.join('');
 }
 $('#printBtn').addEventListener('click', function () {

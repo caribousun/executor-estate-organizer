@@ -251,18 +251,32 @@ main { max-width: 880px; margin: 0 auto; padding: 18px 16px 40px; }
 
 /* ---------- print ---------- */
 #printSheet { display: none; }
+@page { size: Letter; margin: 12mm; }
 @media print {
-  body { background: #fff; }
+  body { background: #fff; margin: 0; }
   .hero, .hero-band, .hero-band svg, .tabs, main, .foot, .sample-banner { display: none !important; }
-  #printSheet { display: block; font-family: Georgia, serif; color: #000; padding: 12px; }
-  #printSheet .p-title { font-size: 20px; margin: 0 0 4px; }
+  #printSheet { display: block; font-family: Georgia, serif; color: #000; padding: 0; line-height: 1.35; }
+  #printSheet .p-title { font-size: 19px; margin: 0 0 4px; }
   #printSheet .p-meta { font-size: 12px; color: #333; margin: 2px 0; }
-  #printSheet .p-h { font-size: 15px; margin: 18px 0 6px; border-bottom: 1.5px solid #10233d; padding-bottom: 3px; }
-  #printSheet .p-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
-  #printSheet .p-table td { padding: 4px 2px; border-bottom: 1px solid #ccc; }
+  #printSheet .p-h { font-size: 14.5px; margin: 12px 0 5px; border-bottom: 1.5px solid #10233d; padding-bottom: 3px; }
+  #printSheet .p-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  #printSheet .p-table td { padding: 2.5px 2px; border-bottom: 1px solid #ccc; }
   #printSheet .p-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
-  #printSheet .p-line { font-size: 13px; margin: 3px 0; }
+  #printSheet .p-line { font-size: 12.5px; margin: 2px 0; }
   #printSheet .p-line span, #printSheet .p-empty { color: #555; font-size: 12.5px; }
+  /* Pagination (Albert print review, 2026-12-10): a heading never
+     strands at a page foot, a table never splits mid-row (and the
+     short summary tables — Final Accounting totals, category and
+     beneficiary tables — never split at all), a wrapped line never
+     splits, and the closing block (Journey checklist + disclaimer)
+     stays together: it either fits in the space remaining or moves
+     whole to the next page as a complete, meaningful block. */
+  #printSheet .p-h { break-after: avoid; page-break-after: avoid; }
+  #printSheet .p-table { break-inside: avoid; page-break-inside: avoid; }
+  #printSheet .p-table tr { break-inside: avoid; page-break-inside: avoid; }
+  #printSheet .p-line { break-inside: avoid; page-break-inside: avoid; }
+  #printSheet .p-closing { break-inside: avoid; page-break-inside: avoid; }
+  #printSheet .p-keep { break-inside: avoid; page-break-inside: avoid; }
 }
 @media (prefers-reduced-motion: reduce) {
   .view.active { animation: none; }
